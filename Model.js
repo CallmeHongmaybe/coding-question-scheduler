@@ -1,0 +1,1 @@
+// get table data of each sheet, as well as its accompanying metadata like scheduling mode, target mastery time / target retention
